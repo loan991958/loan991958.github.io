@@ -256,6 +256,12 @@ h2 {
 #batTbChatGpt{
   color:#42300d;
   text-align: center;
+  height: 100vh; /* Dự phòng cho trình duyệt cũ */
+  height: 100dvh; /* Khớp vùng hiển thị thực tế trên iPhone */
+  min-height: -webkit-fill-available;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
 }
 
 
